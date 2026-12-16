@@ -1,0 +1,67 @@
+GHOSTSCRIPT END USER LICENSE AGREEMENT (EULA)
+Version 2.0.0
+Copyright (c) 2027 CBE-STUDIO. All rights reserved.
+
+IMPORTANT: READ CAREFULLY BEFORE USING THIS SOFTWARE.
+
+This End User License Agreement ("Agreement") is a legal agreement between you
+("User") and CBE-STUDIO ("Owner") for the Ghostscript software, including the
+executable, user interface, documentation, logos, branding, and related files
+(collectively, the "Software").
+
+By downloading, installing, copying, or using the Software, you agree to this
+Agreement. If you do not agree, do not use the Software.
+
+1. LICENSE GRANT
+   CBE-STUDIO grants you a limited, non-exclusive, non-transferable, revocable
+   license to use the Software for personal or internal lawful purposes.
+
+2. RESTRICTIONS
+   You may NOT:
+   - Copy, sell, rent, lease, sublicense, distribute, or republish the Software
+     except as expressly authorized in writing by CBE-STUDIO.
+   - Reverse engineer, decompile, disassemble, extract source/resources, or
+     attempt to derive the source code or underlying structure of the Software,
+     except to the extent such restriction is prohibited by applicable law.
+   - Modify, adapt, translate, or create derivative works based on the Software.
+   - Remove, alter, or obscure copyright, trademark, branding, logo, or
+     proprietary notices.
+   - Rebrand, rename, or present the Software or any modified copy as your own
+     product or as a product of any entity other than CBE-STUDIO.
+   - Use the Software for unlawful, harmful, or abusive purposes.
+
+3. OWNERSHIP
+   The Software is licensed, not sold. CBE-STUDIO retains all right, title, and
+   interest in and to the Software, including all intellectual property rights.
+
+4. THIRD-PARTY COMPONENTS
+   The Software may include or use third-party open-source components (including
+   Prometheus Lua obfuscator components). Those components remain subject to
+   their respective licenses. This EULA applies to CBE-STUDIO's original
+   branding, packaging, UI, and proprietary portions of the Software.
+
+5. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, OR
+   AVAILABILITY.
+
+6. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, CBE-STUDIO SHALL NOT BE LIABLE FOR
+   ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE
+   DAMAGES, OR ANY LOSS OF DATA, PROFITS, BUSINESS, OR GOODWILL, ARISING OUT OF
+   OR RELATED TO THE USE OF OR INABILITY TO USE THE SOFTWARE.
+
+7. DISCLAIMER (OBFUSCATION/ANALYSIS)
+   Obfuscation is a deterrent, not a guarantee of secrecy or security. Analysis
+   output is best-effort and may be incomplete. You are responsible for scripts
+   you submit, analyze, obfuscate, distribute, or execute.
+
+8. TERMINATION
+   This license terminates automatically if you violate this Agreement. Upon
+   termination, you must stop using the Software and delete all copies.
+
+9. CONTACT / OFFICIAL SOURCE
+   Official source: https://github.com/CBE-STUDIO
+   For permissions or licensing inquiries, contact CBE-STUDIO via the official
+   GitHub page.
