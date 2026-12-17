@@ -46,6 +46,7 @@ Everything runs locally on your machine. Scripts are never uploaded.
 ## Features
 
 - Obfuscator — Minify / Weak / Medium / Strong presets
+- Defaults to Roblox LuaU mode (Lua51 still selectable)
 - Analyzer — best-effort LuaU inspection and beautify
 - Local-only processing — no uploads, no telemetry
 - Professional dark UI — custom window, tab workspaces, drag & drop, stats
